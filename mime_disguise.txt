@@ -1,0 +1,14 @@
+image/jpeg
+image/png
+image/gif
+image/bmp
+image/webp
+text/plain
+text/html
+application/x-php
+application/x-httpd-php
+application/octet-stream
+application/x-msdownload
+application/javascript
+application/json
+multipart/form-data

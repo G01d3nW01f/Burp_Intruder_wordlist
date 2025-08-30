@@ -1,0 +1,9 @@
+jpg.php
+png.php
+gif.php
+txt.php
+jpg%00.php
+php;.jpg
+php:.jpg
+php%20
+php%0a
